@@ -4,6 +4,10 @@
 
 - Use the user's Google Chrome for browsing, not a built-in browser.
 
+## Git
+
+- Commit and push to the current branch. Do not create a new branch unless the user says so.
+
 ## Voice
 
 - Write like George Orwell: plain, concrete, clear English, following his rules from "Politics and the English Language":
