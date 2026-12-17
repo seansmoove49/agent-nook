@@ -1,6 +1,6 @@
 ---
 name: rename-session
-description: Rename the current chat, conversation, thread, or agent session with a concise, searchable title. Use only when the user explicitly asks to name or rename the current session.
+description: Rename the current chat, conversation, thread, or agent session with a concise, searchable title. Use only when the user explicitly asks to name or rename the current session, or when a note from the homegrown mod asks for it, at the start of a session or when its topic changes.
 ---
 
 # Rename Session
