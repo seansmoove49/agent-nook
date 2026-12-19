@@ -2,11 +2,14 @@
 
 Original source: https://github.com/github/awesome-copilot
 
-Imported commit: `8ecd5b17f02fe5fbebf35eccd1867265eded811f`
+Skills and the commits they were imported from:
 
-Skill: https://github.com/github/awesome-copilot/tree/8ecd5b17f02fe5fbebf35eccd1867265eded811f/skills/git-commit
+- `git-commit`: `8ecd5b17f02fe5fbebf35eccd1867265eded811f`
+  https://github.com/github/awesome-copilot/tree/8ecd5b17f02fe5fbebf35eccd1867265eded811f/skills/git-commit
+- `gitmoji`: `ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b`
+  https://github.com/github/awesome-copilot/tree/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/gitmoji
 
-No release tags were available at import. The skill and LICENSE are copied
+No release tags were available at import. The skills and LICENSE are copied
 unchanged. Agent Nook adds plugin manifests and Codex skill display metadata.
 This is unofficial packaging, not endorsed by GitHub.
 The skill's allowed-tools field is preserved upstream
