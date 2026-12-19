@@ -18,7 +18,8 @@ export const register: Register = (on) => {
     await $.tool.register({
       name: 'rename_session',
       description:
-        'Rename the current session. The new title applies as soon as this reply ends. Use only when no other tool can rename the session.',
+        'Rename the current session. The new title applies as soon as this reply ends. Use only when no other tool can rename the session. ' +
+        'Load the homegrown:rename-session skill before calling this tool. Titles follow the form `Topic: Outcome`, four to eight words.',
       inputSchema: {
         type: 'object',
         properties: { title: { type: 'string', description: 'The new session title' } },
