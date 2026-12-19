@@ -1,6 +1,6 @@
 ---
 name: gitmoji
-description: 'Generates commit messages following the gitmoji convention (https://gitmoji.dev) — picks the right emoji for the intent of the change and writes a well-formed message. Use when asked to "write a gitmoji commit", "add an emoji to my commit message", "which gitmoji should I use", "gitmoji this change", or when a project uses gitmoji-style commit messages. Works from a git diff, staged changes, or a plain description of the change. Generates the message only — does not run git commands.'
+description: 'Generates commit messages following the gitmoji convention (https://gitmoji.dev) — picks the right emoji for the intent of the change and writes a short message in the style of the FastAPI author (tiangolo). Use when asked to "write a gitmoji commit", "add an emoji to my commit message", "which gitmoji should I use", "gitmoji this change", or when a project uses gitmoji-style commit messages. Works from a git diff, staged changes, or a plain description of the change. Generates the message only — does not run git commands.'
 license: MIT
 ---
 
@@ -17,38 +17,39 @@ This skill **only generates the message** — it never runs `git commit` or any 
 - User pastes a git diff or describes a change in a project that uses gitmoji-style commit history
 - User wants an expressive, scannable commit history using emojis
 
-**When not to use:** if the project follows plain [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, ...) without emojis, use the `conventional-commit` or `commit-message-storyteller` skill instead. If unsure which convention the project uses, ask the user to provide recent commit history (for example, the output of `git log --oneline -10`).
+**When not to use:** if the project follows plain [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, ...) without emojis, use the `git-commit` skill instead.
 
 ## Message Format
 
-The gitmoji specification:
+Follow the style of Sebastián Ramírez (tiangolo), as in FastAPI, Typer and SQLModel:
 
 ```
-<intention> [scope?][:?] <message>
+<emoji> <Verb> <what changed> [(#PR)]
 ```
 
-- **intention** — exactly one gitmoji expressing the goal of the commit
-- **scope** *(optional)* — the section of the codebase affected, in parentheses
-- **message** — a brief imperative explanation of the change
+- **emoji** — exactly one gitmoji, as the Unicode character, never a `:shortcode:`
+- **Verb** — an imperative verb with a capital first letter: Add, Update, Fix, Remove, Upgrade, Use, Refactor, Simplify, Drop, Tweak, Move, Rename, Document
+- **what changed** — a short phrase; name the part of the project in the phrase, never as a scope
+- **(#PR)** — the pull request number, only when the commit merges a pull request
 
 Examples:
 
 ```
-✨ add multi-tenant support to the billing service
-🐛 (auth) prevent token refresh loop on expired sessions
-♻️ (api): extract pagination logic into shared helper
+✨ Add multi-tenant support to the billing service
+🐛 Prevent token refresh loop on expired sessions in auth
+♻️ Extract pagination logic into a shared helper
+🐛 Fix `Depends(max_concurrency=...)` with postponed annotations (#16974)
+⬆️ Upgrade `ruff` to 0.15.6
+🙈 Update gitignore, include all coverage files
 ```
 
-### Emoji Style: Unicode vs Shortcode
+Rules:
 
-Gitmoji supports two equivalent notations:
-
-| Style | Example | When to prefer |
-|-------|---------|----------------|
-| Unicode | `✨ add dark mode` | Default — renders everywhere, shorter subject line |
-| Shortcode | `:sparkles: add dark mode` | Platforms that render shortcodes (GitHub, GitLab) or teams that grep commit logs by code |
-
-**Match the repository's existing history.** If recent commits use `:sparkles:`-style shortcodes, generate shortcodes; otherwise default to unicode emojis.
+- No scope in parentheses and no `type:` prefix
+- Put function names, options, packages, commands and file paths in backticks
+- Join two closely related changes with a comma rather than "and" when it reads well
+- No trailing period
+- Keep the subject short: about 40 characters is typical, 72 at most
 
 ## How It Works
 
@@ -96,15 +97,21 @@ Rules for ambiguous cases:
 - **Fix vs hotfix:** 🚑️ only for urgent production fixes; everyday bug fixes are 🐛
 - **Security fix:** 🔒️ wins over 🐛 when the bug is a security issue
 - **Formatting-only changes:** 🎨 for code structure/formatting; 💄 only for UI/style files (CSS, themes)
+- **CI:** 👷 for anything in CI or GitHub Actions workflows; 💚 only when fixing a broken build
+- **Ignore files:** 🙈 for `.gitignore` changes
+- **Images and logos:** 🍱 for adding or updating assets
+- **Contributors and sponsors:** 👥 for people lists; 🔧 for sponsor or other config data
+- **Releases:** 🔖 with the subject `Release version X.Y.Z`
+- **Dependencies:** ⬆️ with the subject ``Upgrade `package` to X.Y``; ➕ and ➖ for adding and removing one
 - **One emoji per commit** — never stack emojis; if two intents feel equally dominant, see mixed changes below
 
 ### Step 4: Write the Message
 
-- Imperative mood: "add", "fix", "remove" — not "added" or "fixes"
+- Imperative mood: "Add", "Fix", "Remove" — not "Added" or "Fixes"
+- Capitalize the first word after the emoji; no trailing period
 - Keep the subject line under 72 characters including the emoji
-- Lowercase start, no trailing period
-- Add a scope in parentheses when the project's history uses scopes
-- Add a body (separated by a blank line) only when the *why* is not obvious from the subject
+- Never add a scope; say which part changed in plain words if it matters
+- Leave out the body in most commits. Add one (separated by a blank line) only when the *why* is not obvious from the subject
 
 ### Step 5: Output
 
@@ -113,7 +120,7 @@ Produce the commit message in a copyable code block, followed by one line explai
 **Example output:**
 
 ```
-🐛 (auth) prevent token refresh loop on expired sessions
+🐛 Prevent token refresh loop on expired sessions
 
 Expired sessions triggered a refresh that failed validation and
 re-triggered itself, crashing the app. A recursion guard now aborts
@@ -128,9 +135,9 @@ the cycle and returns a clean 401.
 |-----------|---------------|
 | Mixed changes (e.g. feature + refactor in one diff) | Pick the emoji for the *dominant* intent, and suggest splitting into separate commits if the concerns are unrelated |
 | Breaking change | Use 💥 as the intention and describe the break in the body |
-| Revert | ⏪️ with a subject referencing the reverted commit |
-| Merge commit | 🔀 `merge branch '<name>' into <target>` |
-| Initial commit | 🎉 `begin project` |
+| Revert | ⏪️ `Revert "<original subject>"` |
+| Merge commit | 🔀 `Merge branch '<name>' into <target>` |
+| Initial commit | 🎉 `Begin project` |
 | Work in progress | 🚧 with a clear note of what remains |
 | No matching emoji feels right | Re-scan the [full reference](references/gitmoji-reference.md); if still nothing fits, fall back to the closest generic intent (✨, 🐛, or ♻️) |
 
@@ -140,7 +147,7 @@ the cycle and returns a clean 401.
 # Get your staged diff to paste into Copilot
 git diff --staged
 
-# Check which emoji style the repo already uses
+# Check recent subjects in the repo
 git log --oneline -10
 ```
 
