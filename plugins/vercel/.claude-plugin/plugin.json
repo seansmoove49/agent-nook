@@ -7,6 +7,5 @@
     "name": "Vercel"
   },
   "homepage": "https://github.com/vercel-labs/skills",
-  "license": "MIT",
-  "icon": "./assets/icon-light.svg"
+  "license": "MIT"
 }
