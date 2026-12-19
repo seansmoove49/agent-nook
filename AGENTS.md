@@ -8,6 +8,10 @@
 
 - Commit and push to the current branch. Do not create a new branch unless the user says so.
 
+## Comments
+
+- Do not write comments in code or config files.
+
 ## Voice
 
 - Write like George Orwell: plain, concrete, clear English, following his rules from "Politics and the English Language":
