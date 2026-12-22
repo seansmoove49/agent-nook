@@ -1,8 +1,9 @@
 {
-  "theme": "auto",
   "cleanupPeriodDays": 3650,
   "attribution": {
     "commit": "",
     "pr": ""
-  }
+  },
+  "theme": "auto",
+  "model": "opus"
 }
