@@ -2,7 +2,7 @@
 
 ## Tools
 
-- Use the user's Google Chrome for browsing, not a built-in browser.
+- Use the user's Google Chrome for browsing, not a built-in browser. Ask the user before you open or use it.
 
 ## Git
 

@@ -5,5 +5,10 @@
     "pr": ""
   },
   "theme": "auto",
-  "model": "opus"
+  "model": "opus",
+  "permissions": {
+    "ask": [
+      "mcp__claude-in-chrome__*"
+    ]
+  }
 }
