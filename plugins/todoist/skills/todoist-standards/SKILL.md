@@ -11,11 +11,11 @@ Apply these rules to every task you add or change. Use the Todoist MCP tools to 
 
 - Say what to do, why, and who it is for: verb, thing, reason, person.
 - Start with a verb: `Buy`, `Call`, `Upload`, `Cancel`.
-- Name the person when you can: `my` for the user, or `for Mom`, `for doorman`. If you do not know the reason or the person, leave it out or ask. Never guess.
+- Name the person when you can: `my` for the user, or `for Mom`, `for doorman`. If you do not know the reason or the person, ask. Never guess.
 - Name the next step, not the whole goal. Write `Book Boston flight to visit Mom in March`, not `Plan trip`.
 - Avoid vague verbs: `figure out`, `handle`, `deal with`, `work on`, `look into`.
 - Capitalize the first word and proper nouns only. Put no period at the end.
-- Use seven or eight words, so that titles look alike in a list. Do not leave a title short.
+- Use seven or eight words, so that titles look alike in a list. Do not leave a title short unless the user skips the questions.
 - Leave out due dates, priorities and longer background. They belong in the date, the priority and the notes.
 - If a task needs steps on different days, make one task for the next step and list the rest in the notes.
 
@@ -24,6 +24,23 @@ Apply these rules to every task you add or change. Use the Todoist MCP tools to 
 | `dentist` | `Call dentist to book cleaning for my teeth` |
 | `Buy flowers` | `Buy flowers to celebrate birthday for Mom` |
 | `Figure out how to fix the sink` | `Call plumber to fix my leaking kitchen sink` |
+
+## Ask for missing details
+
+Before you add or rename a task, check what the user has told you. Ask for whatever is missing and matters:
+
+1. Why: what is it for?
+2. Who: is it for the user or someone else?
+3. When: which day will the user do it, and is there a real deadline?
+4. How: is there a link, phone number, amount or contact to keep?
+
+- Ask everything in one message, with at most four short questions. For several tasks, group the questions by task.
+- Use the harness's question tool if it has one, and offer likely answers to pick from. Otherwise number the questions so the user can answer in a few words.
+- Do not ask what the user has already said or what the task makes plain. For a simple errand, ask only why and who, and only if unclear.
+- If the user says `skip` or does not know, save the task with what you have. A short title is then fine.
+- Ask once. Do not press for more.
+
+Example: for `buy flowers`, ask `Who are they for, what is the occasion, and which day will you buy them?`
 
 ## Notes
 
@@ -59,7 +76,7 @@ Keep everything in the Inbox until it holds more than 25 tasks. Then suggest pro
 
 ## Workflow
 
-1. When the user asks for a new task, apply the rules and add it. Show the final name, date and priority.
-2. When the user asks for a tidy, read all tasks first. Show the old name, new name, date and priority in a table, and wait for approval.
+1. When the user asks for a new task, ask for missing details, apply the rules and add it. Show the final name, date and priority.
+2. When the user asks for a tidy, read all tasks first and ask for missing details. Then show the old name, new name, date and priority in a table, and wait for approval.
 3. Complete a task when the user says it is done. Ask before deleting one.
 4. If a task has been overdue for more than a week, ask whether to do it, move it or drop it.
