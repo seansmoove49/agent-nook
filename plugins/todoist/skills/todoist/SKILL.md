@@ -5,7 +5,7 @@ description: Manage the user's Todoist tasks, projects, and labels through the T
 
 # Todoist
 
-Use the `todoist` MCP server tools for all Todoist work.
+Use the `todoist` MCP server tools for all Todoist work. Before you add, rename, reschedule or tidy tasks, load the `todoist-standards` skill and follow its rules.
 
 ## First use
 
