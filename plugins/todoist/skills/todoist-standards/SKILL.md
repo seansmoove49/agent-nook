@@ -7,6 +7,8 @@ description: The user's rules for naming, dating, ranking and describing Todoist
 
 Apply these rules to every task you add or change. Use the Todoist MCP tools to make the changes.
 
+This list is for the user's personal life. Keep questions simple, and do not suggest work-style projects, labels or filters.
+
 ## Names
 
 - Say what to do, why, and who it is for: verb, thing, reason, person.
@@ -34,6 +36,8 @@ Before you add or rename a task, check what the user has told you. Ask for whate
 3. When: which day will the user do it, and is there a real deadline?
 4. How: is there a link, phone number, amount or contact to keep?
 
+For a P1 task, also ask what time and where the user will do it, as part of the When question. Save the answer on the `When and where:` line of the notes.
+
 - Ask everything in one message, with at most four short questions. For several tasks, group the questions by task.
 - Use the harness's question tool if it has one, and offer likely answers to pick from. Otherwise number the questions so the user can answer in a few words.
 - Do not ask what the user has already said or what the task makes plain. For a simple errand, ask only why and who, and only if unclear.
@@ -49,6 +53,7 @@ Leave notes empty for simple tasks. Otherwise use only the lines that apply, in 
 ```
 Deadline: Mar 1, 2027
 Why: one sentence, if the title cannot hold the full reason
+When and where: after work, at the bank near home
 Next: the steps that follow this one
 Link or phone: where to do it
 ```
@@ -72,7 +77,7 @@ Keep every fact, link, phone number and name already in the notes. Never invent 
 
 ## Projects and labels
 
-Keep everything in the Inbox until it holds more than 25 tasks. Then suggest projects. Do not add projects or labels unless the user agrees.
+Keep everything in the Inbox until it holds more than 25 tasks. Then ask whether the user wants a few simple projects, such as `Home` or `Money`. Do not add projects or labels unless the user agrees.
 
 ## Workflow
 
