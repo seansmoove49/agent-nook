@@ -9,19 +9,21 @@ Apply these rules to every task you add or change. Use the Todoist MCP tools to 
 
 ## Names
 
+- Say what to do, why, and who it is for: verb, thing, reason, person.
 - Start with a verb: `Buy`, `Call`, `Upload`, `Cancel`.
-- Name the next step, not the whole goal. Write `Book flight to Boston`, not `Plan trip`.
+- Name the person when you can: `my` for the user, or `for Mom`, `for doorman`. If you do not know the reason or the person, leave it out or ask. Never guess.
+- Name the next step, not the whole goal. Write `Book Boston flight to visit Mom in March`, not `Plan trip`.
 - Avoid vague verbs: `figure out`, `handle`, `deal with`, `work on`, `look into`.
 - Capitalize the first word and proper nouns only. Put no period at the end.
-- Use at most eight words.
-- Leave out dates, priorities and background. They belong in the date, the priority and the notes.
+- Use seven or eight words, so that titles look alike in a list. Do not leave a title short.
+- Leave out due dates, priorities and longer background. They belong in the date, the priority and the notes.
 - If a task needs steps on different days, make one task for the next step and list the rest in the notes.
 
 | Instead of | Write |
 |---|---|
-| `dentist` | `Call dentist to book cleaning` |
-| `Renew passport in March` | `Renew passport` |
-| `Figure out how to fix the sink` | `Call plumber about kitchen sink` |
+| `dentist` | `Call dentist to book cleaning for my teeth` |
+| `Buy flowers` | `Buy flowers to celebrate birthday for Mom` |
+| `Figure out how to fix the sink` | `Call plumber to fix my leaking kitchen sink` |
 
 ## Notes
 
@@ -29,7 +31,7 @@ Leave notes empty for simple tasks. Otherwise use only the lines that apply, in 
 
 ```
 Deadline: Mar 1, 2027
-Why: one sentence
+Why: one sentence, if the title cannot hold the full reason
 Next: the steps that follow this one
 Link or phone: where to do it
 ```
