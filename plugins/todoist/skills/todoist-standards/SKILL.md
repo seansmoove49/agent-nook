@@ -38,8 +38,10 @@ Before you add or rename a task, check what the user has told you. Ask for whate
 
 For a P1 task, also ask what time and where the user will do it, as part of the When question. Save the answer on the `When and where:` line of the notes.
 
-- Ask everything in one message, with at most four short questions. For several tasks, group the questions by task.
-- Use the harness's question tool if it has one, and offer likely answers to pick from. Otherwise number the questions so the user can answer in a few words.
+- Ask everything at once, with at most four short questions. For several tasks, group the questions by task.
+- Ask through the harness's question widget, such as `AskUserQuestion` in Claude Code. Use it for every question about tasks: missing details, which task the user means, and approval of a tidy. Load the tool first if it is deferred.
+- Give each question two to four likely answers to pick from, and name the task in the question. Include `Skip` when the detail is optional.
+- Type questions in the chat only if the harness has no question widget. Then number them so the user can answer in a few words.
 - Do not ask what the user has already said or what the task makes plain. For a simple errand, ask only why and who, and only if unclear.
 - If the user says `skip` or does not know, save the task with what you have. A short title is then fine.
 - Ask once. Do not press for more.
@@ -82,6 +84,6 @@ Keep everything in the Inbox until it holds more than 25 tasks. Then ask whether
 ## Workflow
 
 1. When the user asks for a new task, ask for missing details, apply the rules and add it. Show the final name, date and priority.
-2. When the user asks for a tidy, read all tasks first and ask for missing details. Then show the old name, new name, date and priority in a table, and wait for approval.
+2. When the user asks for a tidy, read all tasks first and ask for missing details. Then show the old name, new name, date and priority in a table, and ask for approval with the widget.
 3. Complete a task when the user says it is done. Ask before deleting one.
 4. If a task has been overdue for more than a week, ask whether to do it, move it or drop it.
