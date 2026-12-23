@@ -1,7 +1,7 @@
 {
   "name": "todoist",
   "displayName": "Todoist",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Manage Todoist tasks and projects through Todoist's official remote MCP server.",
   "author": {
     "name": "Sean Wang"

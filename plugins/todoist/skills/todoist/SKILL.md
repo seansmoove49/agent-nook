@@ -15,7 +15,7 @@ If the Todoist tools report that authentication is needed, tell the user to run 
 
 - **Add**: ask for missing details as `todoist-standards` says, then create the task with a clear title; pass natural-language due dates (such as "tomorrow 9am") and the project or labels the user named.
 - **List today**: filter for `today | overdue` and show title, project, and due time.
-- **Complete**: find the task first; if several match, ask which one before completing.
+- **Complete**: find the task first; if several match, ask which one with the question widget before completing.
 - **Update or reschedule**: confirm the matched task, then change only the requested fields.
 - Confirm before deleting anything. Summarize what changed afterwards.
 
