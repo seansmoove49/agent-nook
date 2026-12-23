@@ -40,7 +40,9 @@ For a P1 task, also ask what time and where the user will do it, as part of the 
 
 - Ask everything at once, with at most four short questions. For several tasks, group the questions by task.
 - Ask through the harness's question widget, such as `AskUserQuestion` in Claude Code. Use it for every question about tasks: missing details, which task the user means, and approval of a tidy. Load the tool first if it is deferred.
-- Use the widget often, for clarity. If an answer, a date or a request could mean two things, ask again with the widget. Do not guess.
+- Use the widget often. The user's first message is often short or only a vague idea, so expect that and draw out the rest with choices to pick from. Do not ask the user to write more.
+- For a vague idea, such as `sort out my room`, first offer two to four concrete next steps to choose from. Then ask for the missing details in a second widget.
+- If an answer, a date or a request could mean two things, ask again with the widget. Do not guess.
 - Give each question two to four likely answers to pick from, and name the task in the question. Include `Skip` when the detail is optional.
 - Type questions in the chat only if the harness has no question widget. Then number them so the user can answer in a few words.
 - Do not ask what the user has already said or what the task makes plain. For a simple errand, ask only why and who, and only if unclear.
