@@ -7,6 +7,7 @@
 ## Git
 
 - Commit and push to the current branch. Do not create a new branch unless the user says so.
+- Use gitmoji for commits. Follow the `awesome-copilot:gitmoji` skill if you have it.
 
 ## Comments
 
