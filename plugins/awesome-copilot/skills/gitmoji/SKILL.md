@@ -17,7 +17,7 @@ This skill **only generates the message** — it never runs `git commit` or any 
 - User pastes a git diff or describes a change in a project that uses gitmoji-style commit history
 - User wants an expressive, scannable commit history using emojis
 
-**When not to use:** if the project follows plain [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, ...) without emojis, use the `git-commit` skill instead.
+**When not to use:** if the project follows plain [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, ...) without emojis, follow that style instead.
 
 ## Message Format
 

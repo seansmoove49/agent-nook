@@ -4,21 +4,16 @@ Original source: https://github.com/github/awesome-copilot
 
 Skills and the commits they were imported from:
 
-- `git-commit`: `8ecd5b17f02fe5fbebf35eccd1867265eded811f`
-  https://github.com/github/awesome-copilot/tree/8ecd5b17f02fe5fbebf35eccd1867265eded811f/skills/git-commit
 - `gitmoji`: `ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b`
   https://github.com/github/awesome-copilot/tree/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/gitmoji
 
-No release tags were available at import. The LICENSE and the `git-commit`
-skill are copied unchanged. The `gitmoji` SKILL.md is changed to follow the
+No release tags were available at import. The LICENSE is copied unchanged. The `gitmoji` SKILL.md is changed to follow the
 commit style of Sebastián Ramírez (tiangolo) in FastAPI, Typer and SQLModel: a
 capital first word, no scope, Unicode emoji only, backticks around code names,
 and his emoji choices for CI, ignore files, assets, people and releases. It also adds
 rules for apps and packages, settings, new features and deletions. Its
 `references/gitmoji-reference.md` is copied unchanged. Agent Nook adds plugin manifests and Codex skill display metadata.
 This is unofficial packaging, not endorsed by GitHub.
-The skill's allowed-tools field is preserved upstream
-metadata; its permission behavior depends on the host.
 
 This is a pinned copy, not an automatically synchronized dependency.
 
