@@ -7,7 +7,7 @@
   "theme": "auto",
   "model": "opus",
   "permissions": {
-    "ask": [
+    "allow": [
       "mcp__claude-in-chrome__*"
     ]
   }
