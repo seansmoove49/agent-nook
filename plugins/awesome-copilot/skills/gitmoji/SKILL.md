@@ -96,15 +96,15 @@ Rules for ambiguous cases:
 - **Tests:** ✅ for adding/updating passing tests; 🧪 only for intentionally failing tests (e.g. TDD red step)
 - **Fix vs hotfix:** 🚑️ only for urgent production fixes; everyday bug fixes are 🐛
 - **Security fix:** 🔒️ wins over 🐛 when the bug is a security issue
-- **Formatting-only changes:** 🎨 for code structure/formatting; 💄 only for UI/style files (CSS, themes)
+- **Formatting-only changes:** 🎨 for code structure/formatting; 💄 only for UI/style files (CSS, themes) and settings that change only looks
 - **CI:** 👷 for anything in CI or GitHub Actions workflows; 💚 only when fixing a broken build
 - **Ignore files:** 🙈 for `.gitignore` changes
 - **Images and logos:** 🍱 for adding or updating assets
 - **Contributors and sponsors:** 👥 for people lists; 🔧 for sponsor or other config data
 - **Releases:** 🔖 with the subject `Release version X.Y.Z`
 - **Dependencies:** ⬆️ with the subject ``Upgrade `package` to X.Y``; ➕ and ➖ for adding and removing one
-- **Apps and packages:** ➕ and ➖ for any app or package in a `Brewfile`, never 🔥
-- **Settings:** 🔧 for turning a setting on or off, or giving it a new value, never ✨ or 🔥
+- **Apps and packages:** ➕ and ➖ for any app or package in a `Brewfile`, never 🔥; ➕ when one app replaces another
+- **Settings:** 🔧 for turning a setting on or off, or giving it a new value, never ✨ or 🔥; 💄 when the setting changes only looks, such as a font size or theme
 - **New features:** ✨ only for something new the user can do
 - **Deletions:** 🔥 only for deleting the project's own code or files
 - **One emoji per commit** — never stack emojis; if two intents feel equally dominant, see mixed changes below
