@@ -13,7 +13,8 @@ No release tags were available at import. The LICENSE and the `git-commit`
 skill are copied unchanged. The `gitmoji` SKILL.md is changed to follow the
 commit style of Sebastián Ramírez (tiangolo) in FastAPI, Typer and SQLModel: a
 capital first word, no scope, Unicode emoji only, backticks around code names,
-and his emoji choices for CI, ignore files, assets, people and releases. Its
+and his emoji choices for CI, ignore files, assets, people and releases. It also adds
+rules for apps and packages, settings, new features and deletions. Its
 `references/gitmoji-reference.md` is copied unchanged. Agent Nook adds plugin manifests and Codex skill display metadata.
 This is unofficial packaging, not endorsed by GitHub.
 The skill's allowed-tools field is preserved upstream
